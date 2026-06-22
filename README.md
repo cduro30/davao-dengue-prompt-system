@@ -13,7 +13,9 @@ This project presents a localized prompt engineering system designed for baranga
 > Act as a Public Health Program Strategist specializing in barangay-level disease prevention systems in Davao City. Your objective is to draft a 300-word operational briefing for barangay health workers and local response teams.
 
 Context: Rising dengue cases have been reported in several barangays in Davao City due to stagnant water accumulation during the rainy season and inconsistent community clean-up participation.
+
 Constraints: Use a professional, community-centered tone. Do NOT reference global health organizations or international case studies. Focus strictly on barangay-level interventions and local health coordination. Avoid technical medical jargon. Ensure clarity for non-medical personnel
+
 Format: Output in clear Markdown with exactly three actionable steps under the heading:
 
 ---
